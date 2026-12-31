@@ -1,0 +1,7 @@
+---
+---
+@import "{{ jekyll-theme-slate }}";
+
+body, p, li, span {
+  color: #f0f0f0 !important;
+}
