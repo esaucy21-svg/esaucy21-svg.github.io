@@ -1,6 +1,23 @@
 ---
 ---
 @import "{{ jekyll-theme-slate }}";
+body {
+  color: #ffffff; /* White or light gray */
+}
+
+.post, .content {
+  color: #f0f0f0;
+}
+
+/* If you see this */
+.text {
+  opacity: 1%; /* or 0.01 */
+}
+
+/* Change to */
+.text {
+  opacity: 1; /* or delete this line directly */
+}
 
 body, p, li, span {
   color: #f0f0f0 !important;
