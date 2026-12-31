@@ -19,6 +19,4 @@ body {
   opacity: 1; /* or delete this line directly */
 }
 
-body, p, li, span {
-  color: #f0f0f0 !important;
-}
+
